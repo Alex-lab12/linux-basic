@@ -1,0 +1,8 @@
+#!/bin/bash
+# Basic Linux commands - first project
+
+ls -la
+pwd
+date
+mkdir my_test_folder
+echo "Hello Network & SysAdmin" > my_test_folder/hello.txt
